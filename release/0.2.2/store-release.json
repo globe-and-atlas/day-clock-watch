@@ -1,0 +1,114 @@
+{
+  "app_id": "dcbdf56b56c14d5eaa13fa86",
+  "version": "0.2.2",
+  "sha256": "1bb7d94967f0a93ac053e07189ede4dd89df61133f0525c62e18cf8d485e8d3b",
+  "public_verified": true,
+  "response": {
+    "success": true,
+    "release": {
+      "id": "e4c0e211d7cb43b38c4b468f",
+      "app_id": "dcbdf56b56c14d5eaa13fa86",
+      "has_pbw": true,
+      "capabilities": [
+        "configurable"
+      ],
+      "js_md5": null,
+      "published_date": "2026-11-22T20:34:08.556",
+      "release_notes": "Adds native support for original Pebble Time Round.",
+      "version": "0.2.2",
+      "compatibility": [
+        "emery",
+        "gabbro",
+        "diorite",
+        "flint",
+        "basalt",
+        "aplite",
+        "chalk"
+      ],
+      "is_published": true,
+      "pbw_url": "/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.2.2/dd447f66-01a5-4bdd-bf3e-8963c4a61068.pbw",
+      "pbw_size": 700803,
+      "created_at": "2026-11-22T20:34:08.556",
+      "settings_page_url": null,
+      "settings_page_final_url": null,
+      "settings_page_http_status": null,
+      "settings_page_check_status": null,
+      "settings_page_last_error": null,
+      "settings_page_checked_at": null,
+      "companion_ios_url": null,
+      "companion_ios_final_url": null,
+      "companion_ios_http_status": null,
+      "companion_ios_check_status": null,
+      "companion_ios_last_error": null,
+      "companion_ios_checked_at": null,
+      "companion_android_url": null,
+      "companion_android_final_url": null,
+      "companion_android_http_status": null,
+      "companion_android_check_status": null,
+      "companion_android_last_error": null,
+      "companion_android_checked_at": null,
+      "appinfo_json": {
+        "name": "day-clock-watch",
+        "uuid": "e91a9ffb-5d95-44b9-92b9-e82abae1953c",
+        "appKeys": {
+          "Sport": 10003,
+          "Palette": 10002,
+          "DateFormat": 10001,
+          "TimeFormat": 10000
+        },
+        "longName": "Day Clock",
+        "watchapp": {
+          "watchface": true
+        },
+        "resources": {
+          "media": []
+        },
+        "shortName": "Day Clock",
+        "sdkVersion": "3",
+        "companyName": "Daniel Bally",
+        "displayName": "Day Clock",
+        "messageKeys": {
+          "Sport": 10003,
+          "Palette": 10002,
+          "DateFormat": 10001,
+          "TimeFormat": 10000
+        },
+        "capabilities": [
+          "configurable"
+        ],
+        "versionLabel": "0.2.2",
+        "enableMultiJS": true,
+        "targetPlatforms": [
+          "emery",
+          "gabbro",
+          "diorite",
+          "flint",
+          "basalt",
+          "aplite",
+          "chalk"
+        ]
+      }
+    },
+    "message": "Release created successfully",
+    "screenshotResults": {
+      "uploaded": [
+        {
+          "platform": "chalk",
+          "filename": "chalk_01_day-clock-watch-chalk-production-1-mode-0.gif",
+          "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/34325079-7e65-4ee1-8af2-5393c4b66ce1.gif"
+        },
+        {
+          "platform": "chalk",
+          "filename": "chalk_02_day-clock-watch-chalk-production-4-mode-1.gif",
+          "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/84471883-46d9-4b6c-8780-900c6814a12d.gif"
+        },
+        {
+          "platform": "chalk",
+          "filename": "chalk_03_day-clock-watch-chalk-production-5-mode-1.gif",
+          "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/0c07e51d-e3ec-4118-9eb7-3a015ec6f9c0.gif"
+        }
+      ],
+      "failed": []
+    }
+  }
+}

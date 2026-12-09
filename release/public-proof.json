@@ -1,0 +1,228 @@
+{
+  "app_id": "dcbdf56b56c14d5eaa13fa86",
+  "name": "Day Clock",
+  "version": "0.2.0",
+  "uuid": "e91a9ffb-5d95-44b9-92b9-e82abae1953c",
+  "url": "https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86",
+  "sha256": "408f2cc031f5f225850914f145c0c8a6411461192a3e5655730463db7779480f",
+  "public_verified": true,
+  "screenshot_results": {
+    "uploaded": [
+      {
+        "platform": "diorite",
+        "filename": "diorite_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/9588dac8-0c50-4b43-a584-7f7cc3da106d.png"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/3f7ecbf5-b6c4-49ba-823a-393ca7dc8d9d.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/cfcb1514-8706-437d-8270-88235ee7d0a6.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/3a928368-61ce-4a4e-86bb-492eed763937.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/05b776ef-7749-40ae-bb4e-208e0b4ad8ae.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/51aaaf18-75fa-4118-a28f-203ebdbd9789.png"
+      }
+    ],
+    "failed": []
+  },
+  "pbw_url": "https://appstore-api.repebble.com/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.2.0/bc685392-0d35-4a4e-82a2-b4f21d2236b9.pbw",
+  "pbw_exact": true,
+  "gallery_order": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1b586d7e-b0ea-4adc-acd6-07427003064f.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/c3cd6849-a97c-4fee-9e43-03b2fe0c7edf.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/42646ee1-6fea-4aea-8918-bb75222d032c.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/14493a44-e54a-45d4-87c6-9e2771a416a6.gif"
+    ],
+    "diorite": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/9588dac8-0c50-4b43-a584-7f7cc3da106d.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/3f7ecbf5-b6c4-49ba-823a-393ca7dc8d9d.png"
+    ],
+    "flint": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/cfcb1514-8706-437d-8270-88235ee7d0a6.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/3a928368-61ce-4a4e-86bb-492eed763937.png"
+    ],
+    "basalt": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/05b776ef-7749-40ae-bb4e-208e0b4ad8ae.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/51aaaf18-75fa-4118-a28f-203ebdbd9789.png"
+    ]
+  },
+  "matched_assets": [
+    {
+      "filename": "emery_01_scenes-colors.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "sha256": "be819f94dd0a057f7bad783ebdab1005b8be0786e13c212f52503baa4232f69b",
+      "source_sha256": "be819f94dd0a057f7bad783ebdab1005b8be0786e13c212f52503baa4232f69b",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "emery_02_quarters.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "sha256": "079ec49830839b2f6c72ca58472e5cfb0907a6c03f1f043ff86dea1e9e625392",
+      "source_sha256": "079ec49830839b2f6c72ca58472e5cfb0907a6c03f1f043ff86dea1e9e625392",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "emery_03_hockey.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "sha256": "188cb295a44874f836b7a259493bdee60c9d961e2afd71f5024321025ac94c39",
+      "source_sha256": "188cb295a44874f836b7a259493bdee60c9d961e2afd71f5024321025ac94c39",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "emery_04_12h.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "sha256": "064e03353a191e68a62c7b7adac47f3d19acd228d1b18be23e7611c725098b51",
+      "source_sha256": "064e03353a191e68a62c7b7adac47f3d19acd228d1b18be23e7611c725098b51",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "emery_05_palette-3.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif",
+      "sha256": "57f93cce3aafbcb5b6111af419f8bc78c5866d581a94e5e3062f7d583ac06d1e",
+      "source_sha256": "57f93cce3aafbcb5b6111af419f8bc78c5866d581a94e5e3062f7d583ac06d1e",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "gabbro_01_scenes-colors.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif",
+      "sha256": "221acfbda4a011bcd5994a229d73d1df25f544109feea13fed1a1843ac06c323",
+      "source_sha256": "221acfbda4a011bcd5994a229d73d1df25f544109feea13fed1a1843ac06c323",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "gabbro_02_quarters.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1b586d7e-b0ea-4adc-acd6-07427003064f.gif",
+      "sha256": "1b1c662fa29f4beff2c17cc428aad5dbec554d0125bd06898feb04945ac24651",
+      "source_sha256": "1b1c662fa29f4beff2c17cc428aad5dbec554d0125bd06898feb04945ac24651",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "gabbro_03_hockey.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/c3cd6849-a97c-4fee-9e43-03b2fe0c7edf.gif",
+      "sha256": "b5a6d3206230a216f3edeb15d0da205b2dd6811e412b7678646efef38497308a",
+      "source_sha256": "b5a6d3206230a216f3edeb15d0da205b2dd6811e412b7678646efef38497308a",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "gabbro_04_12h.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/42646ee1-6fea-4aea-8918-bb75222d032c.gif",
+      "sha256": "eef4fec3a9d7fd1c6b881108228d470ba78b565587cd9bf013a3246686111333",
+      "source_sha256": "eef4fec3a9d7fd1c6b881108228d470ba78b565587cd9bf013a3246686111333",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "gabbro_05_palette-3.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/14493a44-e54a-45d4-87c6-9e2771a416a6.gif",
+      "sha256": "af5d859e2bc9d89285eb809bd3ef12b42e7d5ee9a1f63331a0b970189bd55d2e",
+      "source_sha256": "af5d859e2bc9d89285eb809bd3ef12b42e7d5ee9a1f63331a0b970189bd55d2e",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "diorite_01_quarters.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png",
+      "sha256": "2d0f9a0b1343d8d643c932aa64d938adb6b437a0cc64e0c45b7e5bc7fd44b304",
+      "source_sha256": "90b8b0b790c582822c498fad471679612ccbcc0c6b3b6b119665aa4f33cdeccf",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "diorite_02_hockey.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/9588dac8-0c50-4b43-a584-7f7cc3da106d.png",
+      "sha256": "1ca045afe24613fcfbb6f0f0c327a829cbe192048df5fb4ff3aaa16f630e1a88",
+      "source_sha256": "0c92a83c975e81d924e633290346409b738cfc45e88b24a5b72bdd0760ac00fc",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "diorite_03_12h.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/3f7ecbf5-b6c4-49ba-823a-393ca7dc8d9d.png",
+      "sha256": "dcc8c44283fdd24279e50e0898060a7970560fc6b03deaccf870c307a56ce6d0",
+      "source_sha256": "2ef876f2dc013fefa4baa513ade84a31395d8b920248f0b7cf67d8f556e6c0b0",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "flint_01_quarters.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png",
+      "sha256": "2d0f9a0b1343d8d643c932aa64d938adb6b437a0cc64e0c45b7e5bc7fd44b304",
+      "source_sha256": "90b8b0b790c582822c498fad471679612ccbcc0c6b3b6b119665aa4f33cdeccf",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "flint_02_hockey.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/cfcb1514-8706-437d-8270-88235ee7d0a6.png",
+      "sha256": "1ca045afe24613fcfbb6f0f0c327a829cbe192048df5fb4ff3aaa16f630e1a88",
+      "source_sha256": "0c92a83c975e81d924e633290346409b738cfc45e88b24a5b72bdd0760ac00fc",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "flint_03_12h.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/3a928368-61ce-4a4e-86bb-492eed763937.png",
+      "sha256": "dcc8c44283fdd24279e50e0898060a7970560fc6b03deaccf870c307a56ce6d0",
+      "source_sha256": "2ef876f2dc013fefa4baa513ade84a31395d8b920248f0b7cf67d8f556e6c0b0",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "basalt_01_quarters.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png",
+      "sha256": "a402ed82b33187fc62656f989a281c1cc381dccafc5ccee2bfdc35870251d21c",
+      "source_sha256": "eecf71a4a0d4b356665076326e1bc5108612a51361b68ee37ca7bf88b5fdb865",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "basalt_02_hockey.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/05b776ef-7749-40ae-bb4e-208e0b4ad8ae.png",
+      "sha256": "13081edf3d2ed7f6334ca6a733fa6fa2d467f196f8ee4ad250324a3b3636d624",
+      "source_sha256": "6c0a2c737409b0b397c6ae4c8edce4c5ae462849b2d7986f61dd813161bc09c2",
+      "native_pixels_exact": true
+    },
+    {
+      "filename": "basalt_03_12h.png",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/51aaaf18-75fa-4118-a28f-203ebdbd9789.png",
+      "sha256": "6a70aa84af450fb656fd81f6a4ce1bfd9f281e22201898f00e067be6928fbacb",
+      "source_sha256": "2fba8a610d742c87c6e0dead4d067d067dfe181de1bbaaf78378564eb77e858c",
+      "native_pixels_exact": true
+    }
+  ],
+  "existing_animated_galleries_preserved": true
+}

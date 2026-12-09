@@ -1,0 +1,42 @@
+{
+  "name": "day-clock-watch",
+  "version": "0.2.2",
+  "private": true,
+  "author": "Daniel Bally",
+  "keywords": [
+    "pebble-app"
+  ],
+  "pebble": {
+    "displayName": "Day Clock",
+    "uuid": "e91a9ffb-5d95-44b9-92b9-e82abae1953c",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "gabbro",
+      "diorite",
+      "flint",
+      "basalt",
+      "aplite",
+      "chalk"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "TimeFormat",
+      "DateFormat",
+      "Palette",
+      "Sport"
+    ],
+    "resources": {
+      "media": []
+    }
+  },
+  "dependencies": {
+    "@rebble/clay": "1.1.0"
+  }
+}

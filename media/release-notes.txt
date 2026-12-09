@@ -1,0 +1,1 @@
+Adds Pebble 2, Pebble 2 Duo, and Pebble Time/Time Steel support. Both scoreboard modes use a compact native layout, with clear monochrome active-period highlights and room for actual time and the optional date. Existing Time 2 and Round 2 support retained.

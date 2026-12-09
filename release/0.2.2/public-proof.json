@@ -1,0 +1,50 @@
+{
+  "url": "https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86",
+  "downloads": [
+    "https://appstore-api.repebble.com/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.2.2/dd447f66-01a5-4bdd-bf3e-8963c4a61068.pbw"
+  ],
+  "galleries": {
+    "aplite": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/aplite/9782d3f2-1423-4e3c-b3d9-c1875e5a4bfe.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/aplite/54cb9635-9a5b-4fc0-b977-6fe4cb3d01e6.gif"
+    ],
+    "basalt": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/05b776ef-7749-40ae-bb4e-208e0b4ad8ae.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/51aaaf18-75fa-4118-a28f-203ebdbd9789.png"
+    ],
+    "chalk": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/34325079-7e65-4ee1-8af2-5393c4b66ce1.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/84471883-46d9-4b6c-8780-900c6814a12d.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/chalk/0c07e51d-e3ec-4118-9eb7-3a015ec6f9c0.gif"
+    ],
+    "diorite": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/9588dac8-0c50-4b43-a584-7f7cc3da106d.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/3f7ecbf5-b6c4-49ba-823a-393ca7dc8d9d.png"
+    ],
+    "emery": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif"
+    ],
+    "flint": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/cfcb1514-8706-437d-8270-88235ee7d0a6.png",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/3a928368-61ce-4a4e-86bb-492eed763937.png"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1b586d7e-b0ea-4adc-acd6-07427003064f.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/c3cd6849-a97c-4fee-9e43-03b2fe0c7edf.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/42646ee1-6fea-4aea-8918-bb75222d032c.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/14493a44-e54a-45d4-87c6-9e2771a416a6.gif"
+    ]
+  },
+  "download": "https://appstore-api.repebble.com/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.2.2/dd447f66-01a5-4bdd-bf3e-8963c4a61068.pbw",
+  "sha256": "1bb7d94967f0a93ac053e07189ede4dd89df61133f0525c62e18cf8d485e8d3b",
+  "native_pixels_exact": true,
+  "prior_leads_preserved": true
+}

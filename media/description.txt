@@ -1,0 +1,12 @@
+Make every day a game day.
+
+Day Clock turns the hours until midnight into a bold sports scoreboard. Watch the seconds count down, follow your quarter or hockey period, and keep the actual local time in view below.
+
+• Four-quarter mode: four six-hour quarters.
+• Hockey mode: three eight-hour periods.
+• Six colors: Amber, Ice White, Electric Blue, Mint, Red, and Orchid.
+• Actual time in 12-hour, 24-hour, or watch-default format.
+• Optional date in YYYY-MM-DD, MM/DD/YYYY, or DD/MM/YYYY format.
+• Native layouts for Pebble Time 2 and Pebble Round 2.
+
+The countdown resets at local midnight and follows your watch’s local clock. No phone connection or location needed for timekeeping. Seconds update every second.

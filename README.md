@@ -1,28 +1,14 @@
-# day-clock-watch
+---
+generated_by: "OpenAI Codex (GPT-6; exact variant not exposed)"
+timestamp: "2026-11-20T12:00:00-06:00"
+---
+# Day Clock
+A scoreboard for the day. The large display shows hours and minutes until midnight; seconds count down below. At midnight it starts at 24:00:00. Four quarters divide the local civil day into six-hour blocks; hockey uses three eight-hour blocks. DST follows the watch civil clock.
 
-Scaffolded from `project-template` using the `workflow-python` profile.
+Six palettes, actual time in watch-default/12/24-hour format, optional numeric dates. Time 2, Round 2, Pebble 2, Pebble 2 Duo, and Time/Time Steel. Second tick updates the display; no phone or network service.
 
-## Project Profile
+Build: `python3 execution/build.py`.
+Native QA: `python3 execution/build.py --fixture` then `python3 execution/capture_native.py`.
+Production: `dist/Day-Clock-0.2.0.pbw`. Fixture is isolated in `.tmp/fixture.pbw`.
 
-- `profile`: `workflow-python`
-- `deploy`: `local-only`
-- `runtime`: `python`
-- `loop_mode`: `data`
-- `knowledge_level`: `heavy`
-
-## Workshop Standard
-
-This project follows the 3-layer architecture:
-
-```text
-directives/     Layer 1 — What to do
-agent           Layer 2 — Decide → Delegate → Verify
-execution/      Layer 3 — Deterministic execution (when this profile uses it)
-```
-
-## Next Steps
-
-1. Fill in the actual project description here.
-2. Update `task.md` with the first real milestone.
-3. Populate `knowledge/context.md`.
-4. Draft the first workflow directive in `directives/`.
+Compact native QA: `python3 execution/capture_native.py --compact`. Native screenshots are stored under `.tmp/native/` with platform prefixes.

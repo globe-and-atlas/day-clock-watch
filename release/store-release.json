@@ -1,0 +1,59 @@
+{
+  "app_id": "dcbdf56b56c14d5eaa13fa86",
+  "name": "Day Clock",
+  "version": "0.2.0",
+  "uuid": "e91a9ffb-5d95-44b9-92b9-e82abae1953c",
+  "url": "https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86",
+  "sha256": "408f2cc031f5f225850914f145c0c8a6411461192a3e5655730463db7779480f",
+  "public_verified": true,
+  "screenshot_results": {
+    "uploaded": [
+      {
+        "platform": "diorite",
+        "filename": "diorite_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/9588dac8-0c50-4b43-a584-7f7cc3da106d.png"
+      },
+      {
+        "platform": "diorite",
+        "filename": "diorite_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/3f7ecbf5-b6c4-49ba-823a-393ca7dc8d9d.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/cfcb1514-8706-437d-8270-88235ee7d0a6.png"
+      },
+      {
+        "platform": "flint",
+        "filename": "flint_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/flint/3a928368-61ce-4a4e-86bb-492eed763937.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_01_quarters.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_02_hockey.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/05b776ef-7749-40ae-bb4e-208e0b4ad8ae.png"
+      },
+      {
+        "platform": "basalt",
+        "filename": "basalt_03_12h.png",
+        "url": "/api/assets/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/51aaaf18-75fa-4118-a28f-203ebdbd9789.png"
+      }
+    ],
+    "failed": []
+  }
+}

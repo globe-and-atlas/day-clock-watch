@@ -1,0 +1,34 @@
+{
+  "url": "https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86",
+  "downloads": [
+    "https://appstore-api.repebble.com/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.2.0/bc685392-0d35-4a4e-82a2-b4f21d2236b9.pbw"
+  ],
+  "galleries": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif"
+    ],
+    "basalt": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png"
+    ],
+    "diorite": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png"
+    ],
+    "flint": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif"
+    ]
+  },
+  "lead_hashes": {
+    "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif": "be819f94dd0a057f7bad783ebdab1005b8be0786e13c212f52503baa4232f69b",
+    "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/basalt/6de820c5-aa4b-40eb-a0a4-3a2995bc7a1c.png": "a402ed82b33187fc62656f989a281c1cc381dccafc5ccee2bfdc35870251d21c",
+    "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/diorite/52c9f36a-05a8-4ebe-85da-55ac3331436f.png": "2d0f9a0b1343d8d643c932aa64d938adb6b437a0cc64e0c45b7e5bc7fd44b304",
+    "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/flint/62656e9f-c8d7-428b-ba0d-9e22190324d6.png": "2d0f9a0b1343d8d643c932aa64d938adb6b437a0cc64e0c45b7e5bc7fd44b304",
+    "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif": "221acfbda4a011bcd5994a229d73d1df25f544109feea13fed1a1843ac06c323"
+  }
+}

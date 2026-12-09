@@ -1,0 +1,80 @@
+{
+  "app_id": "dcbdf56b56c14d5eaa13fa86",
+  "name": "Day Clock",
+  "version": "0.1.0",
+  "uuid": "e91a9ffb-5d95-44b9-92b9-e82abae1953c",
+  "url": "https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86",
+  "sha256": "c609ec753121e1117b10e89af721fa6f2432d17cc3043dd1595124a846fc7676",
+  "public_verified": true,
+  "screenshot_results": {},
+  "pbw_url": "https://appstore-api.repebble.com/api/assets/pbw/dcbdf56b56c14d5eaa13fa86/0.1.0/51e0aafd-5bb2-46b7-a4b2-f7180b3edaf9.pbw",
+  "pbw_exact": true,
+  "gallery_order": {
+    "emery": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif"
+    ],
+    "gabbro": [
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1b586d7e-b0ea-4adc-acd6-07427003064f.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/c3cd6849-a97c-4fee-9e43-03b2fe0c7edf.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/42646ee1-6fea-4aea-8918-bb75222d032c.gif",
+      "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/14493a44-e54a-45d4-87c6-9e2771a416a6.gif"
+    ]
+  },
+  "matched_assets": [
+    {
+      "filename": "emery_01_scenes-colors.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/db86e58d-220b-44e8-b809-7f2bcf685df7.gif",
+      "sha256": "be819f94dd0a057f7bad783ebdab1005b8be0786e13c212f52503baa4232f69b"
+    },
+    {
+      "filename": "emery_02_quarters.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/ca3eb4ff-fa5c-4e9d-867b-3c2ce7d35d9d.gif",
+      "sha256": "079ec49830839b2f6c72ca58472e5cfb0907a6c03f1f043ff86dea1e9e625392"
+    },
+    {
+      "filename": "emery_03_hockey.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/17fa57ad-ae9d-4c79-ab43-962f8bbb72a1.gif",
+      "sha256": "188cb295a44874f836b7a259493bdee60c9d961e2afd71f5024321025ac94c39"
+    },
+    {
+      "filename": "emery_04_12h.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/b4b7781c-5a1e-40bb-8736-ff97aac5a4c9.gif",
+      "sha256": "064e03353a191e68a62c7b7adac47f3d19acd228d1b18be23e7611c725098b51"
+    },
+    {
+      "filename": "emery_05_palette-3.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/emery/c25a29ee-5487-4d7a-9391-8dd4dd715d9b.gif",
+      "sha256": "57f93cce3aafbcb5b6111af419f8bc78c5866d581a94e5e3062f7d583ac06d1e"
+    },
+    {
+      "filename": "gabbro_01_scenes-colors.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1a93fd96-88cb-4aa3-8946-a440151d6e19.gif",
+      "sha256": "221acfbda4a011bcd5994a229d73d1df25f544109feea13fed1a1843ac06c323"
+    },
+    {
+      "filename": "gabbro_02_quarters.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/1b586d7e-b0ea-4adc-acd6-07427003064f.gif",
+      "sha256": "1b1c662fa29f4beff2c17cc428aad5dbec554d0125bd06898feb04945ac24651"
+    },
+    {
+      "filename": "gabbro_03_hockey.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/c3cd6849-a97c-4fee-9e43-03b2fe0c7edf.gif",
+      "sha256": "b5a6d3206230a216f3edeb15d0da205b2dd6811e412b7678646efef38497308a"
+    },
+    {
+      "filename": "gabbro_04_12h.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/42646ee1-6fea-4aea-8918-bb75222d032c.gif",
+      "sha256": "eef4fec3a9d7fd1c6b881108228d470ba78b565587cd9bf013a3246686111333"
+    },
+    {
+      "filename": "gabbro_05_palette-3.gif",
+      "url": "https://assets.repebble.com/screenshots/dcbdf56b56c14d5eaa13fa86/gabbro/14493a44-e54a-45d4-87c6-9e2771a416a6.gif",
+      "sha256": "af5d859e2bc9d89285eb809bd3ef12b42e7d5ee9a1f63331a0b970189bd55d2e"
+    }
+  ]
+}
