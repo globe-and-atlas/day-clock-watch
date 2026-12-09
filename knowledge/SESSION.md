@@ -57,3 +57,7 @@ Verdict: kept — Looks good, ship all four verified updates
 Status: Public version 0.2.2 verified at https://apps.repebble.com/dcbdf56b56c14d5eaa13fa86. The public bundle matches release bytes. Added 3 native screenshots across chalk. Existing leads retained position and bytes. Evidence: release/0.2.2/public-proof.json.
 S.D.G.: Owners of the added watch models can install the face and preview it at native resolution.
 Feynman gap: Physical-watch use remains untested. Store downloads and galleries were independently verified.
+
+## Checkpoint Log
+
+- 2026-12-09 06:55 — commit: feat: Day Clock source, store media and release records | .gitignore,README.md,execution/build.py,execution/capture_native.py,execution/compose_compact.py
